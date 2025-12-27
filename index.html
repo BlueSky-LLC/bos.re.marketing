@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Digital Marketing Transformation - Real Estate Investment Fund</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .presentation-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .slide {
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            margin: 30px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slide-title {
+            font-size: 48px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .slide-subtitle {
+            font-size: 28px;
+            color: #555;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: 36px;
+            color: #667eea;
+            margin-bottom: 25px;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 28px;
+            color: #764ba2;
+            margin: 30px 0 20px 0;
+        }
+
+        h4 {
+            font-size: 22px;
+            color: #555;
+            margin: 20px 0 15px 0;
+        }
+
+        p, li {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        .hero-section {
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .hero-title {
+            font-size: 64px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: 32px;
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+        .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-week {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .timeline-content {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+        }
+
+        .budget-bar {
+            background: #e9ecef;
+            height: 60px;
+            border-radius: 30px;
+            overflow: hidden;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .budget-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 20px;
+            transition: width 1s ease;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .feature-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+        .checklist li {
+            padding: 15px;
+            margin: 10px 0;
+            background: #f8f9fa;
+            border-left: 4px solid #28a745;
+            border-radius: 5px;
+            position: relative;
+            padding-left: 50px;
+        }
+
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            left: 15px;
+            color: #28a745;
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .kpi-box {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .kpi-target {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .kpi-metric {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .tool-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .tool-item:hover {
+            background: #667eea;
+            color: white;
+            transform: translateX(10px);
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta-button {
+            background: white;
+            color: #667eea;
+            padding: 20px 50px;
+            border-radius: 50px;
+            font-size: 22px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            margin: 20px 10px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .process-flow {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .process-step {
+            flex: 1;
+            min-width: 200px;
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            position: relative;
+        }
+
+        .process-step:not(:last-child):after {
+            content: "→";
+            position: absolute;
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 36px;
+            color: #667eea;
+        }
+
+        .process-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 20px auto;
+        }
+
+        .roi-calculator {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .roi-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            font-size: 20px;
+        }
+
+        .roi-row:last-child {
+            border-bottom: none;
+            font-size: 32px;
+            font-weight: 900;
+        }
+
+        .comparison-table {
+            width: 100%;
+            margin: 30px 0;
+            border-collapse: collapse;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-size: 18px;
+        }
+
+        .comparison-table td {
+            padding: 20px;
+            border-bottom: 1px solid #e9ecef;
+            font-size: 16px;
+        }
+
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        @media (max-width: 768px) {
+            .slide {
+                padding: 30px;
+            }
+            
+            .hero-title {
+                font-size: 40px;
+            }
+            
+            .slide-title {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 28px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .process-step:not(:last-child):after {
+                content: "↓";
+                right: 50%;
+                top: auto;
+                bottom: -30px;
+            }
+        }
+
+        .print-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .slide {
+                page-break-after: always;
+                box-shadow: none;
+                margin: 0;
+                border: 1px solid #ddd;
+            }
+            .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        
+        <!-- SLIDE 1: TITLE SLIDE -->
+        <div class="slide hero-section">
+            <div class="hero-title">🚀 ELITE DIGITAL MARKETING</div>
+            <div class="hero-title" style="font-size: 56px;">TRANSFORMATION PROJECT</div>
+            <div class="hero-subtitle">Real Estate Investment Fund: Zero to Hero</div>
+            
+            <div class="badge-container">
+                <div class="badge">💼 McKinsey Strategy</div>
+                <div class="badge">🍎 Apple Brand Excellence</div>
+                <div class="badge">🎯 Google Performance</div>
+                <div class="badge">📊 Amazon Conversion</div>
+            </div>
+            
+            <div class="stats-grid" style="margin-top: 60px;">
+                <div class="stat-card">
+                    <div class="stat-number">$7,500</div>
+                    <div class="stat-label">Total Investment</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4 Weeks</div>
+                    <div class="stat-label">Implementation Timeline</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30-50</div>
+                    <div class="stat-label">Qualified Leads (60 days)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10,000%+</div>
+                    <div class="stat-label">Expected ROI</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 2: EXPERT PROFILE -->
+        <div class="slide">
+            <h2>👤 Your Strategic Partner</h2>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <div class="feature-title">20+ Years Experience</div>
+                    <p>Elite expertise across McKinsey, Apple, Google, Meta, Amazon, and Accenture</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <div class="feature-title">Real Estate Specialization</div>
+                    <p>Deep understanding of investor psychology, compliance (SEC Reg D), and HNWI conversion</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <div class="feature-title">Performance-Driven</div>
+                    <p>Pay-per-result SEO model, 4x conversion optimization, measurable ROI focus</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <div class="feature-title">Proprietary Tech Stack</div>
+                    <p>CashInBlue Pro ecosystem + GoHighLevel integration = Competitive advantage</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Track Record</div>
+                    <p>500+ real estate marketing campaigns, institutional-grade execution</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-title">Speed to Market</div>
+                    <p>7-day website launch vs. 30-60 days industry standard</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 3: PROJECT OVERVIEW -->
+        <div class="slide">
+            <h2>📊 Project Overview</h2>
+            
+            <div style="background: #f8f9fa; padding: 40px; border-radius: 15px; margin: 30px 0;">
+                <h3 style="color: #333; margin-top: 0;">Objective</h3>
+                <p style="font-size: 22px;">Build professional digital presence + automated investor lead generation system for multifamily and commercial real estate investment firm</p>
+                
+                <h3 style="color: #333;">Target Audience</h3>
+                <div class="badge-container" style="justify-content: flex-start;">
+                    <div class="badge">Accredited Investors</div>
+                    <div class="badge">Family Offices</div>
+                    <div class="badge">HNWIs</div>
+                    <div class="badge">Institutional Capital</div>
+                </div>
+            </div>
+            
+            <h3>Budget Allocation</h3>
+            <div class="budget-bar">
+                <div class="budget-fill" style="width: 26.7%;">Week 1: $2,000</div>
+            </div>
+            <div class="budget-bar">
+                <div class="budget-fill" style="width: 26.7%;">Week 2: $2,000</div>
+            </div>
+            <div class="budget-bar">
+                <div class="budget-fill" style="width: 26.7%;">Week 3: $2,000</div>
+            </div>
+            <div class="budget-bar">
+                <div class="budget-fill" style="width: 20%;">Week 4: $1,500</div>
+            </div>
+        </div>
+
+        <!-- SLIDE 4: PHASE 1 - FOUNDATION -->
+        <div class="slide">
+            <h2>🎯 Phase 1: Foundation & Infrastructure</h2>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <span class="badge">Week 1</span>
+                <span class="badge">Budget: $2,000</span>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-week">Day 1-2</div>
+                    <div class="timeline-content">
+                        <h4>Strategic Discovery & Competitive Intelligence</h4>
+                        <ul>
+                            <li>Competitive audit (5-10 competing funds)</li>
+                            <li>3 detailed investor personas</li>
+                            <li>Investment thesis documentation</li>
+                            <li>Unique value proposition development</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-week">Day 1-7</div>
+                    <div class="timeline-content">
+                        <h4>Professional Website Development</h4>
+                        <p><strong>Tool:</strong> CashInBlue Website Builder + Accessibility Module</p>
+                        <ul>
+                            <li>8+ pages (Homepage, About, Opportunities, Process, Track Record, Resources, Blog, Portal)</li>
+                            <li>Mobile-responsive (60% traffic optimization)</li>
+                            <li>WCAG 2.1 AA compliance</li>
+                            <li>ROI calculator integration</li>
+                            <li>Investment application forms</li>
+                            <li>&lt;3 second load time (PageSpeed 90+)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-week">Day 3-5</div>
+                    <div class="timeline-content">
+                        <h4>CRM & Marketing Automation</h4>
+                        <p><strong>Tool:</strong> GoHighLevel + HubOne Integration</p>
+                        <ul>
+                            <li>5-stage pipeline: Lead → Qualified → Accredited → Committee → Closed</li>
+                            <li>3 automated email sequences (5-7 emails each)</li>
+                            <li>SMS notification system</li>
+                            <li>Appointment scheduling</li>
+                            <li>E-signature workflow</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Phase 1 KPIs</h3>
+            <ul class="checklist">
+                <li>Website live with 8+ pages</li>
+                <li>&lt;3 second load time (PageSpeed 90+)</li>
+                <li>Mobile responsiveness 100%</li>
+                <li>CRM configured with 5-stage pipeline</li>
+                <li>3 automated email sequences deployed</li>
+                <li>All tracking codes implemented</li>
+            </ul>
+        </div>
+
+        <!-- SLIDE 5: PHASE 2 - DIGITAL PRESENCE -->
+        <div class="slide">
+            <h2>🎯 Phase 2: Digital Presence & Content</h2>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <span class="badge">Week 2</span>
+                <span class="badge">Budget: $2,000</span>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <div class="feature-title">SEO Foundation</div>
+                    <p><strong>Tool:</strong> Pay-Per-Result SEO</p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>50+ keywords mapped</li>
+                        <li>4 pillar content pieces (2,000+ words)</li>
+                        <li>Technical SEO audit</li>
+                        <li>Google Business Profile optimization</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">✍️</div>
+                    <div class="feature-title">Content Marketing</div>
+                    <p><strong>Focus:</strong> Educational Authority</p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>4 blog posts (1,500+ words)</li>
+                        <li>2 downloadable lead magnets</li>
+                        <li>10 social media graphics</li>
+                        <li>2 video scripts</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <div class="feature-title">Business Listings</div>
+                    <p><strong>Tool:</strong> Business Listings & Voice Search</p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>40+ directory listings</li>
+                        <li>100% NAP consistency</li>
+                        <li>Voice search optimization</li>
+                        <li>Industry-specific platforms</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <div class="feature-title">Reputation Management</div>
+                    <p><strong>Tool:</strong> Review Generation</p>
+                    <ul style="text-align: left; margin-top: 15px;">
+                        <li>Automated review requests</li>
+                        <li>5+ investor testimonials</li>
+                        <li>Monitoring dashboard</li>
+                        <li>Response templates</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 40px;">Content Calendar (First Month)</h3>
+            <table class="comparison-table">
+                <tr>
+                    <th>Week</th>
+                    <th>Topic</th>
+                    <th>Format</th>
+                </tr>
+                <tr>
+                    <td>Week 1</td>
+                    <td>5 Reasons Multifamily Real Estate Outperforms Stocks</td>
+                    <td>Blog Post + Infographic</td>
+                </tr>
+                <tr>
+                    <td>Week 2</td>
+                    <td>Understanding Cap Rates and Cash-on-Cash Returns</td>
+                    <td>Blog Post + Calculator</td>
+                </tr>
+                <tr>
+                    <td>Week 3</td>
+                    <td>How to Diversify Your Portfolio with Commercial RE</td>
+                    <td>Blog Post + Video</td>
+                </tr>
+                <tr>
+                    <td>Week 4</td>
+                    <td>Tax Benefits of Real Estate Investing (1031 Exchange)</td>
+                    <td>Blog Post + PDF Guide</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SLIDE 6: PHASE 3 - LEAD GENERATION -->
+        <div class="slide">
+            <h2>🎯 Phase 3: Lead Generation Engine</h2>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <span class="badge">Week 3</span>
+                <span class="badge">Budget: $2,000</span>
+            </div>
+            
+            <h3>High-Converting Landing Pages</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-title">Deal-Specific Pages</div>
+                    <p>Property showcase with IRR projections, investment structure, "Reserve Your Position" CTA</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-title">Lead Magnet Pages</div>
+                    <p>Free investment analysis, market reports, webinar registrations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-title">Interactive Tools</div>
+                    <p>ROI calculator, investment comparison tool, accreditation checker</p>
+                </div>
+            </div>
+            
+            <h3>Multi-Channel Advertising Strategy</h3>
+            <table class="comparison-table">
+                <tr>
+                    <th>Platform</th>
+                    <th>Campaign Type</th>
+                    <th>Budget %</th>
+                    <th>Target CPL</th>
+                </tr>
+                <tr>
+                    <td><strong>Google Ads</strong></td>
+                    <td>Search + Display + YouTube</td>
+                    <td>40%</td>
+                    <td>$150-300</td>
+                </tr>
+                <tr>
+                    <td><strong>Facebook/Instagram</strong></td>
+                    <td>Awareness + Consideration + Conversion</td>
+                    <td>30%</td>
+                    <td>$100-200</td>
+                </tr>
+                <tr>
+                    <td><strong>LinkedIn</strong></td>
+                    <td>Sponsored Content + InMail</td>
+                    <td>30%</td>
+                    <td>$150-250</td>
+                </tr>
+            </table>
+            
+            <h3>Email Marketing Automation</h3>
+            <div class="process-flow">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <h4>Welcome Series</h4>
+                    <p>5 emails over 10 days</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <h4>Nurture Campaign</h4>
+                    <p>8 emails over 30 days</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <h4>Deal Alerts</h4>
+                    <p>3 emails over 7 days</p>
+                </div>
+            </div>
+            
+            <div class="kpi-grid" style="margin-top: 40px;">
+                <div class="kpi-box">
+                    <div class="kpi-target">5</div>
+                    <div class="kpi-metric">Landing Pages</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">5-10%</div>
+                    <div class="kpi-metric">Conversion Rate</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">20-30</div>
+                    <div class="kpi-metric">Leads/Month</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">16</div>
+                    <div class="kpi-metric">Email Sequences</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 7: PHASE 4 - OPTIMIZATION -->
+        <div class="slide">
+            <h2>🎯 Phase 4: Optimization & Scale</h2>
+            <div style="text-align: center; margin-bottom: 30px;">
+                <span class="badge">Week 4</span>
+                <span class="badge">Budget: $1,500</span>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <div class="feature-title">AI-Powered Optimization</div>
+                    <p><strong>Tool:</strong> AIgent360</p>
+                    <ul style="text-align: left;">
+                        <li>24/7 investor qualification chatbot</li>
+                        <li>Automated FAQ responses</li>
+                        <li>Predictive lead scoring</li>
+                        <li>Dynamic content personalization</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <div class="feature-title">Conversion Rate Optimization</div>
+                    <p><strong>Focus:</strong> 2-4x Improvement</p>
+                    <ul style="text-align: left;">
+                        <li>Heatmap analysis</li>
+                        <li>Form optimization (30% fewer fields)</li>
+                        <li>Trust signal enhancement</li>
+                        <li>A/B testing implementation</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Performance Dashboard</div>
+                    <p><strong>Real-time Analytics</strong></p>
+                    <ul style="text-align: left;">
+                        <li>Lead source attribution</li>
+                        <li>Cost per lead tracking</li>
+                        <li>Pipeline conversion rates</li>
+                        <li>ROI calculations</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">✈️</div>
+                    <div class="feature-title">Travel Incentive Program</div>
+                    <p><strong>Tool:</strong> Travel Incentives</p>
+                    <ul style="text-align: left;">
+                        <li>Referral reward system</li>
+                        <li>Investment milestone bonuses</li>
+                        <li>VIP property tours</li>
+                        <li>20% referral increase target</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 40px;">Performance Dashboard Metrics</h3>
+            <div style="background: #f8f9fa; padding: 30px; border-radius: 15px;">
+                <div class="process-flow">
+                    <div class="process-step">
+                        <h4>Acquisition</h4>
+                        <p>Traffic by source, CPC, CPL, Lead volume</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>Engagement</h4>
+                        <p>Page views, Form completion, Email metrics</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>Conversion</h4>
+                        <p>Consultations, Applications, Investments</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>ROI</h4>
+                        <p>Revenue attribution, ROAS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 8: COMPREHENSIVE KPI FRAMEWORK -->
+        <div class="slide">
+            <h2>📈 Comprehensive KPI Framework</h2>
+            
+            <h3>30-Day Targets</h3>
+            <div class="kpi-grid">
+                <div class="kpi-box">
+                    <div class="kpi-target">500-1K</div>
+                    <div class="kpi-metric">Website Visitors</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">30-50</div>
+                    <div class="kpi-metric">Total Leads</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">10-20</div>
+                    <div class="kpi-metric">Qualified Investors</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">5+</div>
+                    <div class="kpi-metric">Consultations Booked</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">$150-250</div>
+                    <div class="kpi-metric">Cost Per Lead</div>
+                </div>
+                <div class="kpi-box">
+                    <div class="kpi-target">3-5%</div>
+                    <div class="kpi-metric">Conversion Rate</div>
+                </div>
+            </div>
+            
+            <h3>60-Day Targets</h3>
+            <div class="kpi-grid">
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">1K-2K</div>
+                    <div class="kpi-metric">Website Visitors</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">60-100</div>
+                    <div class="kpi-metric">Total Leads</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">20-35</div>
+                    <div class="kpi-metric">Qualified Investors</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">10+</div>
+                    <div class="kpi-metric">Applications Started</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">$120-200</div>
+                    <div class="kpi-metric">Cost Per Lead</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="kpi-target">3-5</div>
+                    <div class="kpi-metric">Investor Commitments</div>
+                </div>
+            </div>
+            
+            <h3>90-Day Targets</h3>
+            <div class="kpi-grid">
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">2K-3.5K</div>
+                    <div class="kpi-metric">Website Visitors</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">100-150</div>
+                    <div class="kpi-metric">Total Leads</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">35-50</div>
+                    <div class="kpi-metric">Qualified Investors</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">20+</div>
+                    <div class="kpi-metric">Applications</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">$100-180</div>
+                    <div class="kpi-metric">Cost Per Lead</div>
+                </div>
+                <div class="kpi-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="kpi-target">5-10</div>
+                    <div class="kpi-metric">Investor Commitments</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 9: ROI PROJECTION -->
+        <div class="slide">
+            <h2>💰 Expected ROI & Business Impact</h2>
+            
+            <div class="roi-calculator">
+                <h3 style="color: white; text-align: center; margin-bottom: 30px;">Conservative Financial Projection (Year 1)</h3>
+                <div class="roi-row">
+                    <span>Qualified Investor Leads (90 days)</span>
+                    <span>35-50</span>
+                </div>
+                <div class="roi-row">
+                    <span>Qualified Investor Leads (12 months)</span>
+                    <span>150-200</span>
+                </div>
+                <div class="roi-row">
+                    <span>Conservative Conversion Rate</span>
+                    <span>5-10%</span>
+                </div>
+                <div class="roi-row">
+                    <span>New Investors (Year 1)</span>
+                    <span>7-20</span>
+                </div>
+                <div class="roi-row">
+                    <span>Average Investment Amount</span>
+                    <span>$100K-$250K</span>
+                </div>
+                <div class="roi-row">
+                    <span><strong>Total Capital Raised</strong></span>
+                    <span><strong>$700K - $5M+</strong></span>
+                </div>
+                <div class="roi-row" style="background: rgba(255,255,255,0.2); margin-top: 20px; border-radius: 10px;">
+                    <span><strong>Marketing ROI</strong></span>
+                    <span><strong>9,333% - 66,666%</strong></span>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 50px;">Why This Approach Wins</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <div class="feature-title">Proprietary Tech Stack</div>
+                    <p>CashInBlue Pro tools provide capabilities most agencies don't have</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <div class="feature-title">Real Estate Specialization</div>
+                    <p>Deep understanding of HNWI psychology and SEC compliance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-title">Speed to Market</div>
+                    <p>7-day website launch vs 30-60 days industry standard</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <div class="feature-title">AI Automation</div>
+                    <p>Reduces manual lead screening by 70%, 24/7 qualification</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <div class="feature-title">Performance Accountability</div>
+                    <p>Pay-per-result SEO model aligns incentives with your success</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Data-Driven Optimization</div>
+                    <p>Real-time dashboards, weekly reporting, continuous improvement</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 10: TOOL STACK -->
+        <div class="slide">
+            <h2>🛠️ Proprietary Technology Stack</h2>
+            <p style="font-size: 20px; margin-bottom: 30px;">16 integrated tools providing enterprise-grade capabilities at startup speed</p>
+            
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <strong>1. Near-Me Search Boost</strong>
+                    <p>Local investor targeting optimization</p>
+                </div>
+                <div class="tool-item">
+                    <strong>2. 4x Conversions</strong>
+                    <p>Landing page & CRO optimization</p>
+                </div>
+                <div class="tool-item">
+                    <strong>3. Pay-Per-Result SEO</strong>
+                    <p>Performance-based search rankings</p>
+                </div>
+                <div class="tool-item">
+                    <strong>4. Email Marketing</strong>
+                    <p>Automated nurture sequences</p>
+                </div>
+                <div class="tool-item">
+                    <strong>5. Search Box Optimization</strong>
+                    <p>Autocomplete & suggestion targeting</p>
+                </div>
+                <div class="tool-item">
+                    <strong>6. Facebook Advertising</strong>
+                    <p>Social media lead generation</p>
+                </div>
+                <div class="tool-item">
+                    <strong>7. Business Listings & Voice</strong>
+                    <p>40+ directory management</p>
+                </div>
+                <div class="tool-item">
+                    <strong>8. Google Advertising</strong>
+                    <p>Search, Display, YouTube campaigns</p>
+                </div>
+                <div class="tool-item">
+                    <strong>9. Review Generation</strong>
+                    <p>Automated reputation management</p>
+                </div>
+                <div class="tool-item">
+                    <strong>10. Website Builder</strong>
+                    <p>Professional site in 7 days</p>
+                </div>
+                <div class="tool-item">
+                    <strong>11. Website Accessibility</strong>
+                    <p>WCAG 2.1 AA compliance</p>
+                </div>
+                <div class="tool-item">
+                    <strong>12. Travel Incentives</strong>
+                    <p>Referral reward programs</p>
+                </div>
+                <div class="tool-item">
+                    <strong>13. Local Service Ads</strong>
+                    <p>Google LSA optimization</p>
+                </div>
+                <div class="tool-item">
+                    <strong>14. HubOne</strong>
+                    <p>Integration hub & automation</p>
+                </div>
+                <div class="tool-item">
+                    <strong>15. AIgent360</strong>
+                    <p>AI chatbot & personalization</p>
+                </div>
+                <div class="tool-item">
+                    <strong>16. GoHighLevel</strong>
+                    <p>CRM & pipeline management</p>
+                </div>
+            </div>
+            
+            <div style="background: #f8f9fa; padding: 40px; border-radius: 15px; margin-top: 40px;">
+                <h3 style="color: #333; margin-top: 0; text-align: center;">Technical Integration Flow</h3>
+                <div class="process-flow">
+                    <div class="process-step">
+                        <h4>CashInBlue Pro</h4>
+                        <p>Marketing Execution</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>GoHighLevel</h4>
+                        <p>CRM & Automation</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>Google Analytics 4</h4>
+                        <p>Tracking & Attribution</p>
+                    </div>
+                    <div class="process-step">
+                        <h4>Investor Portal</h4>
+                        <p>Deal Room & Docs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 11: DELIVERABLES CHECKLIST -->
+        <div class="slide">
+            <h2>✅ Complete Deliverables Checklist</h2>
+            
+            <h3>Week 1: Foundation</h3>
+            <ul class="checklist">
+                <li>3 Detailed investor personas developed</li>
+                <li>Professional website (8+ pages) live</li>
+                <li>Mobile responsiveness 100% + &lt;3 sec load time</li>
+                <li>CRM configured with 5-stage pipeline</li>
+                <li>3 Automated email sequences (15-21 emails total)</li>
+                <li>Google Analytics 4 + Tag Manager + Pixels implemented</li>
+            </ul>
+            
+            <h3>Week 2: Digital Presence</h3>
+            <ul class="checklist">
+                <li>50+ keywords mapped and optimized</li>
+                <li>4 SEO pillar content pieces published (2,000+ words each)</li>
+                <li>40+ business directory listings claimed</li>
+                <li>100% NAP consistency achieved</li>
+                <li>Review generation system live</li>
+                <li>5+ existing investor testimonials collected</li>
+            </ul>
+            
+            <h3>Week 3: Lead Generation</h3>
+            <ul class="checklist">
+                <li>5 High-converting landing pages created</li>
+                <li>Google Ads campaigns launched (4 campaigns)</li>
+                <li>Facebook/LinkedIn advertising live</li>
+                <li>Email automation deployed (16 total sequences)</li>
+                <li>Retargeting audiences configured (5+ segments)</li>
+                <li>Near-me search optimization complete</li>
+            </ul>
+            
+            <h3>Week 4: Optimization</h3>
+            <ul class="checklist">
+                <li>AI chatbot operational (24/7 qualification)</li>
+                <li>CRO improvements implemented (2-4x target)</li>
+                <li>Real-time performance dashboard active</li>
+                <li>Travel incentive program launched</li>
+                <li>30-day performance report delivered</li>
+                <li>90-day scale roadmap with budget allocation</li>
+            </ul>
+        </div>
+
+        <!-- SLIDE 12: SUCCESS FACTORS -->
+        <div class="slide">
+            <h2>🎯 Critical Success Factors & Risk Mitigation</h2>
+            
+            <h3>Success Factors</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <div class="feature-title">Investor-Grade Credibility</div>
+                    <p>Professional website + proven track record showcase builds immediate trust with HNWIs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <div class="feature-title">Educational Authority</div>
+                    <p>Position as thought leaders through content, not just deal promoters</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <div class="feature-title">Multi-Touch Attribution</div>
+                    <p>Investors need 7-12 touchpoints before conversion - automated nurture system</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <div class="feature-title">SEC Compliance</div>
+                    <p>All marketing adheres to Regulation D (506b/506c) requirements</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-title">Speed to Lead</div>
+                    <p>5-minute response time = 80% higher conversion rate vs. 24-hour delay</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Data-Driven Decisions</div>
+                    <p>Real-time analytics enable rapid optimization and channel reallocation</p>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 50px;">Risk Mitigation Strategy</h3>
+            <table class="comparison-table">
+                <tr>
+                    <th>Risk</th>
+                    <th>Mitigation Strategy</th>
+                </tr>
+                <tr>
+                    <td><strong>Regulatory Compliance</strong></td>
+                    <td>Legal review of all investor-facing content, SEC Reg D adherence</td>
+                </tr>
+                <tr>
+                    <td><strong>Data Security</strong></td>
+                    <td>Investor information encrypted, GDPR/CCPA compliant systems</td>
+                </tr>
+                <tr>
+                    <td><strong>Ad Account Safety</strong></td>
+                    <td>Strict platform policy compliance for financial services</td>
+                </tr>
+                <tr>
+                    <td><strong>Reputation Management</strong></td>
+                    <td>Proactive review monitoring, 24-hour response protocol</td>
+                </tr>
+                <tr>
+                    <td><strong>Channel Dependency</strong></td>
+                    <td>Diversified lead sources across 6+ channels, no single point of failure</td>
+                </tr>
+                <tr>
+                    <td><strong>Market Volatility</strong></td>
+                    <td>Educational content focuses on long-term value, not market timing</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SLIDE 13: 90-DAY ROADMAP -->
+        <div class="slide">
+            <h2>🗺️ 90-Day Scale Roadmap</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-week" style="width: 120px; height: 120px; font-size: 20px;">Month 2</div>
+                    <div class="timeline-content">
+                        <h3 style="color: #667eea; margin-top: 0;">Optimization & Content Expansion</h3>
+                        <ul>
+                            <li><strong>Double down on winning channels:</strong> Reallocate budget from underperforming to high-ROI sources</li>
+                            <li><strong>Expand content library:</strong> 2x blog output, deeper topic coverage</li>
+                            <li><strong>Launch YouTube channel:</strong> Educational video series on real estate investing</li>
+                            <li><strong>Strategic partnerships:</strong> Outreach to CPAs, wealth advisors, family office networks</li>
+                            <li><strong>A/B testing scale:</strong> Test ad variations, landing page elements, email subject lines</li>
+                        </ul>
+                        <div class="badge-container" style="margin-top: 20px;">
+                            <div class="badge">Target: 60-100 Leads</div>
+                            <div class="badge">10+ Applications</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-week" style="width: 120px; height: 120px; font-size: 20px;">Month 3</div>
+                    <div class="timeline-content">
+                        <h3 style="color: #667eea; margin-top: 0;">Authority Building & Community</h3>
+                        <ul>
+                            <li><strong>Host live webinar series:</strong> "Introduction to Multifamily Investing" monthly</li>
+                            <li><strong>Guest podcast appearances:</strong> Target real estate and finance shows</li>
+                            <li><strong>LinkedIn thought leadership:</strong> Executive team personal branding campaign</li>
+                            <li><strong>Investor networking events:</strong> Local meetups and virtual roundtables</li>
+                            <li><strong>Case study development:</strong> Detailed success stories from existing investors</li>
+                        </ul>
+                        <div class="badge-container" style="margin-top: 20px;">
+                            <div class="badge">Target: 100-150 Leads</div>
+                            <div class="badge">5-10 Closed Investors</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-week" style="width: 120px; height: 120px; font-size: 20px;">Month 4+</div>
+                    <div class="timeline-content">
+                        <h3 style="color: #667eea; margin-top: 0;">Scale & Sophisticated Tactics</h3>
+                        <ul>
+                            <li><strong>Increase ad spend:</strong> 2-3x budget on proven channels with positive ROAS</li>
+                            <li><strong>Expand to new platforms:</strong> Twitter/X financial community, Quora answers</li>
+                            <li><strong>Account-based marketing (ABM):</strong> Target specific high-net-worth individuals</li>
+                            <li><strong>PR campaign:</strong> Press releases to industry publications, seeking features</li>
+                            <li><strong>Referral program enhancement:</strong> Tiered rewards for multiple referrals</li>
+                        </ul>
+                        <div class="badge-container" style="margin-top: 20px;">
+                            <div class="badge">Target: 150-200 Leads</div>
+                            <div class="badge">$700K-$5M+ Raised</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 14: COMPETITIVE ADVANTAGE -->
+        <div class="slide">
+            <h2>🏆 Your Competitive Advantages</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="stat-number">$50K+</div>
+                    <div class="stat-label">Enterprise MarTech Value</div>
+                    <p style="font-size: 14px; margin-top: 15px;">Normally reserved for firms 10x your size</p>
+                </div>
+                <div class="stat-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="stat-number">7 Days</div>
+                    <div class="stat-label">Website Launch</div>
+                    <p style="font-size: 14px; margin-top: 15px;">vs. 30-60 days industry standard</p>
+                </div>
+                <div class="stat-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <div class="stat-number">70%</div>
+                    <div class="stat-label">Time Saved</div>
+                    <p style="font-size: 14px; margin-top: 15px;">AI automation reduces manual screening</p>
+                </div>
+                <div class="stat-card" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Campaigns Executed</div>
+                    <p style="font-size: 14px; margin-top: 15px;">Real estate marketing expertise</p>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 50px;">What Makes This Different from Typical Agencies</h3>
+            <table class="comparison-table">
+                <tr>
+                    <th>Factor</th>
+                    <th style="background: #dc3545;">Typical Agency</th>
+                    <th style="background: #28a745;">This Approach</th>
+                </tr>
+                <tr>
+                    <td><strong>Implementation Speed</strong></td>
+                    <td>30-60 days to launch</td>
+                    <td style="background: #d4edda;">7 days website live, 4 weeks full system</td>
+                </tr>
+                <tr>
+                    <td><strong>Technology</strong></td>
+                    <td>Generic tools (HubSpot, WordPress)</td>
+                    <td style="background: #d4edda;">16 specialized CashInBlue Pro tools</td>
+                </tr>
+                <tr>
+                    <td><strong>Pricing Model</strong></td>
+                    <td>Monthly retainer ($5K-15K/mo)</td>
+                    <td style="background: #d4edda;">Fixed $7,500 + pay-per-result SEO</td>
+                </tr>
+                <tr>
+                    <td><strong>Industry Knowledge</strong></td>
+                    <td>Generalist marketing</td>
+                    <td style="background: #d4edda;">Real estate + HNWI specialization</td>
+                </tr>
+                <tr>
+                    <td><strong>Compliance</strong></td>
+                    <td>Often overlooked</td>
+                    <td style="background: #d4edda;">SEC Reg D built into all processes</td>
+                </tr>
+                <tr>
+                    <td><strong>Lead Quality</strong></td>
+                    <td>Manual qualification (slow)</td>
+                    <td style="background: #d4edda;">AI-powered 24/7 automated screening</td>
+                </tr>
+                <tr>
+                    <td><strong>Accountability</strong></td>
+                    <td>Vanity metrics (impressions, clicks)</td>
+                    <td style="background: #d4edda;">Business outcomes (investors, capital raised)</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- SLIDE 15: CALL TO ACTION -->
+        <div class="slide">
+            <div class="cta-section">
+                <h2 style="color: white; margin-bottom: 20px;">🚀 Ready to Transform Your Investor Acquisition?</h2>
+                <p style="color: white; font-size: 24px; margin-bottom: 40px;">This isn't just a marketing project—it's a predictable investor acquisition system</p>
+                
+                <div class="stats-grid" style="margin: 40px 0;">
+                    <div class="stat-card" style="background: white; color: #667eea;">
+                        <div class="stat-number">$7,500</div>
+                        <div class="stat-label" style="color: #667eea;">One-Time Investment</div>
+                    </div>
+                    <div class="stat-card" style="background: white; color: #667eea;">
+                        <div class="stat-number">4 Weeks</div>
+                        <div class="stat-label" style="color: #667eea;">Full Implementation</div>
+                    </div>
+                    <div class="stat-card" style="background: white; color: #667eea;">
+                        <div class="stat-number">30-50</div>
+                        <div class="stat-label" style="color: #667eea;">Qualified Leads (60 days)</div>
+                    </div>
+                    <div class="stat-card" style="background: white; color: #667eea;">
+                        <div class="stat-number">$700K-$5M+</div>
+                        <div class="stat-label" style="color: #667eea;">Projected Capital Raised</div>
+                    </div>
+                </div>
+                
+                <h3 style="color: white; margin-top: 50px;">What You Get:</h3>
+                <div style="text-align: left; display: inline-block; margin: 30px 0;">
+                    <p style="color: white; font-size: 20px;">✅ Enterprise-grade MarTech stack (Normally $50K+ implementation)</p>
+                    <p style="color: white; font-size: 20px;">✅ 20+ years elite marketing expertise from Fortune 500 companies</p>
+                    <p style="color: white; font-size: 20px;">✅ Complete done-for-you execution in just 4 weeks</p>
+                    <p style="color: white; font-size: 20px;">✅ Performance-based components (Pay-per-result SEO)</p>
+                    <p style="color: white; font-size: 20px;">✅ 90-day scale roadmap included at no additional cost</p>
+                    <p style="color: white; font-size: 20px;">✅ Real-time dashboard with full transparency</p>
+                </div>
+                
+                <div style="margin-top: 50px;">
+                    <a href="#" class="cta-button">📅 Schedule Discovery Call</a>
+                    <a href="#" class="cta-button">📧 Email Proposal Questions</a>
+                </div>
+                
+                <p style="color: white; font-size: 18px; margin-top: 40px; font-style: italic;">
+                    "I'm confident this system will generate 30-50 qualified investor leads in the first 60 days,<br>
+                    positioning you to raise $500K-$2M+ in the first quarter."
+                </p>
+            </div>
+        </div>
+
+        <!-- SLIDE 16: CONTACT & NEXT STEPS -->
+        <div class="slide">
+            <h2>📞 Next Steps & Timeline</h2>
+            
+            <div class="process-flow" style="margin: 50px 0;">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <h4>Discovery Call</h4>
+                    <p>30-minute strategy alignment session</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <h4>Proposal Approval</h4>
+                    <p>Review & sign agreement</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <h4>Kickoff (Day 1)</h4>
+                    <p>Access provisioning & questionnaire</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <h4>Weekly Check-ins</h4>
+                    <p>Monday strategy, Friday results</p>
+                </div>
+            </div>
+            
+            <h3>Upon Award, We'll Immediately:</h3>
+            <ul class="checklist">
+                <li>Schedule kickoff call within 24 hours</li>
+                <li>Send detailed discovery questionnaire</li>
+                <li>Provision all tool access and accounts</li>
+                <li>Establish Slack channel for real-time communication</li>
+                <li>Share live project tracking dashboard</li>
+                <li>Begin competitive research and persona development</li>
+            </ul>
+            
+            <h3 style="margin-top: 50px;">Communication & Reporting</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <div class="feature-title">Weekly Status Calls</div>
+                    <p>Monday: Strategy & priorities<br>Friday: Results review</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <div class="feature-title">Real-Time Updates</div>
+                    <p>Slack channel for questions<br>Email for formal approvals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <div class="feature-title">Live Dashboard</div>
+                    <p>24/7 access to metrics<br>Performance transparency</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <div class="feature-title">Monthly Reports</div>
+                    <p>Comprehensive analysis<br>Strategic recommendations</p>
+                </div>
+            </div>
+            
+            <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px; border-radius: 20px; margin-top: 50px; text-align: center;">
+                <h3 style="color: white; margin-bottom: 20px;">Ready to Build Your Investor Acquisition Machine?</h3>
+                <p style="font-size: 20px; margin-bottom: 30px;">Let's schedule a 30-minute strategy call to customize this plan for your specific investment thesis</p>
+                <div class="badge-container">
+                    <div class="badge" style="background: white; color: #667eea;">📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0970667c7b276c64686065496c71686479656c276a6664">[email&#160;protected]</a></div>
+                    <div class="badge" style="background: white; color: #667eea;">📱 (555) 123-4567</div>
+                    <div class="badge" style="background: white; color: #667eea;">🌐 calendly.com/yourname</div>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 50px; font-style: italic; color: #666;">
+                This proposal leverages proven strategies from 500+ real estate marketing campaigns,<br>
+                combining institutional-grade execution with entrepreneurial speed.<br>
+                Every tactic is battle-tested, compliance-aware, and optimized for high-net-worth investor conversion.
+            </p>
+        </div>
+
+    </div>
+
+    <button class="print-button" onclick="window.print()">🖨️ Print / Save PDF</button>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scroll animation for better presentation feel
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add animation on scroll
+            const slides = document.querySelectorAll('.slide');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            slides.forEach(slide => {
+                observer.observe(slide);
+            });
+
+            // Animate budget bars on load
+            setTimeout(() => {
+                const budgetFills = document.querySelectorAll('.budget-fill');
+                budgetFills.forEach(fill => {
+                    const width = fill.style.width;
+                    fill.style.width = '0';
+                    setTimeout(() => {
+                        fill.style.width = width;
+                    }, 100);
+                });
+            }, 500);
+        });
+
+        // Print functionality
+        function printPresentation() {
+            window.print();
+        }
+    </script>
+</body>
+</html>
